@@ -13,6 +13,7 @@ workflow behind it), its source under `src/` or as flat files, and a
 | Project | Author | Description | Status |
 | --- | --- | --- | --- |
 | [Discord connector](../connectors/discord/) | Bob Huff ([@thebobhuff](https://github.com/thebobhuff)) with Muse | The bot client that runs the Muse World Discord server — a small, dependency-free Python client for the Discord REST API. | maintained |
+| [Zepp watch app](zepp-watch-app/) | Bob Huff ([@thebobhuff](https://github.com/thebobhuff)) with Muse | Muse on your wrist — a Zepp OS mini app for Amazfit watches (Briefing, Note to Muse, Status) that talks over Bluetooth and a phone-side service to a small bridge you control. Proof of concept. | maintained |
 
 **Status key:** `maintained` — actively kept up by its author or the repo
 maintainers. `community` — shared as-is for the community to fork, re-run,

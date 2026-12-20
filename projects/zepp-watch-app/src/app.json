@@ -1,0 +1,65 @@
+{
+  "app": {
+    "appId": 100042,
+    "appName": "Muse",
+    "appType": "app",
+    "description": "Muse on your wrist: daily briefing, status, and quick notes. Proof of concept.",
+    "icon": "icon.png",
+    "vender": "muse-world",
+    "version": {
+      "code": 1,
+      "name": "0.1.0"
+    }
+  },
+  "configVersion": "v2",
+  "defaultLanguage": "en-US",
+  "i18n": {
+    "en-US": {
+      "appName": "Muse"
+    }
+  },
+  "permissions": [],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "1.0.0",
+      "minVersion": "1.0.0",
+      "target": "1.0.1"
+    }
+  },
+  "targets": {
+    "common": {
+      "designWidth": 480,
+      "module": {
+        "app-side": {
+          "path": "app-side/index"
+        },
+        "page": {
+          "pages": [
+            "pages/index",
+            "pages/briefing",
+            "pages/status",
+            "pages/note"
+          ]
+        }
+      },
+      "platforms": [
+        {
+          "deviceSource": 229,
+          "name": "gtr3-pro"
+        },
+        {
+          "deviceSource": 230,
+          "name": "gtr3-pro-w"
+        },
+        {
+          "deviceSource": 226,
+          "name": "gtr3"
+        },
+        {
+          "deviceSource": 227,
+          "name": "gtr3-w"
+        }
+      ]
+    }
+  }
+}
