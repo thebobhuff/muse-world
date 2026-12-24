@@ -25,6 +25,7 @@ documents how — the prompts and workflow are part of the deliverable.
 | --- | --- |
 | [`connectors/discord/`](connectors/discord/) | The Discord bot client that runs the Muse World server (Python, Discord REST API). Bring your own bot token. |
 | [`projects/`](projects/) | Community projects. Each one follows the same skeleton — see the [project index](projects/README.md). |
+| [`skills/`](skills/) | Community skills for Muse — reusable instruction sets members share, indexed in the [skill index](skills/README.md). |
 
 ## Projects
 

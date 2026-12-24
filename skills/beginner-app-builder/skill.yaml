@@ -1,0 +1,5 @@
+name: beginner_app_builder
+title: Beginner App Builder
+description: Build a complete web app for someone who has never built one, and get it online with $0 invested. Teaches GitHub from zero, then builds with Next.js on Vercel with Rust API functions, Supabase database, storage and login (Google and Facebook), Aceternity UI, BeUI and Google's A2UI protocol for agent generated interfaces, five built-in theme references (super premium luxury, video game, neobrutalism, bento, 3D animated), OpenRouter free models for AI features, Google-standard SEO, and strict rules that keep every secret key out of public code.
+category: Work and knowledge
+include_in_prompt: true
